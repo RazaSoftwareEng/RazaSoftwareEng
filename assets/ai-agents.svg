@@ -151,6 +151,7 @@
       <path d="M 700 150 L 560 70"><animate attributeName="stroke-dashoffset" values="0;-16" dur="1s" repeatCount="indefinite"/></path>
       <path d="M 700 150 L 826 82"><animate attributeName="stroke-dashoffset" values="0;-16" dur="1s" repeatCount="indefinite"/></path>
       <path d="M 700 150 L 824 226"><animate attributeName="stroke-dashoffset" values="0;-16" dur="1s" repeatCount="indefinite"/></path>
+      <path d="M 700 150 L 560 226"><animate attributeName="stroke-dashoffset" values="0;-16" dur="1s" repeatCount="indefinite"/></path>
     </g>
     <g filter="url(#soft)">
       <rect x="508" y="56" width="104" height="28" rx="14" fill="#0F172A" stroke="#22D3EE"/>
@@ -159,6 +160,8 @@
       <text x="826" y="87" text-anchor="middle">n8n</text>
       <rect x="784" y="212" width="80" height="28" rx="14" fill="#0F172A" stroke="#E879F9"/>
       <text x="824" y="231" text-anchor="middle">CRM</text>
+      <rect x="522" y="212" width="76" height="28" rx="14" fill="#0F172A" stroke="#34D399"/>
+      <text x="560" y="231" text-anchor="middle">LLM</text>
     </g>
   </g>
 </svg>
