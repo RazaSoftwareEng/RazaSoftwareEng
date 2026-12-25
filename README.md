@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://ali-raza-software-eng.netlify.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=06B6D4&center=true&vCenter=true&width=640&lines=I+build+scalable+web+apps+that+grow+businesses;Python+%7C+Django+%7C+FastAPI+%7C+React+%7C+Next.js;AI+Agents+%26+Business+Automation+(n8n);Open+for+freelance+%26+full-time+work+%F0%9F%9A%80" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=06B6D4&center=true&vCenter=true&width=640&lines=I+build+AI+Agents+%26+Business+Automation+%F0%9F%A4%96;Scalable+web+apps+that+grow+businesses;Python+%7C+Django+%7C+FastAPI+%7C+React+%7C+Next.js;Open+for+freelance+%26+full-time+work+%F0%9F%9A%80" alt="Typing intro" />
   </a>
 </p>
 
@@ -33,9 +33,9 @@ I'm a **Software Engineer & Full-Stack AI Developer** who turns ideas into relia
 class AliRaza:
     role       = "Software Engineer · Full-Stack & AI Developer"
     location   = "Lahore, Pakistan 🇵🇰"
+    ai         = ["AI Agents", "LLM Integrations", "n8n Automation"]  # ⭐ core skill
     backend    = ["Python", "Django", "DRF", "FastAPI", "Node.js", "PHP"]
     frontend   = ["React", "Next.js", "TypeScript", "Tailwind CSS"]
-    ai         = ["AI Agents", "LLM Integrations", "n8n Automation"]
     focus      = "Clean code, fast delivery, products that solve real problems"
     available  = True  # 👉 let's build something together
 ```
@@ -44,23 +44,31 @@ class AliRaza:
 
 ## 💼 What I Can Do For You
 
+<p align="center">
+  <a href="https://wa.me/923043309005?text=Hi%20Ali%20Raza%2C%20I%20want%20to%20discuss%20an%20AI%20agent%20%2F%20automation%20project.">
+    <img src="./assets/ai-agents.svg" width="100%" alt="AI Agents & Automation — my core skill" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/AI_Agents-4F46E5?style=for-the-badge&logo=probot&logoColor=white" alt="AI Agents" />
+  <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/WhatsApp_Bots-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp bots" />
+</p>
+
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <h3>🌐 Full-Stack Web Apps</h3>
       Custom web applications, dashboards and SaaS platforms with React / Next.js and Django / FastAPI — secure, fast and built to scale.
     </td>
-    <td width="50%" valign="top">
-      <h3>🏢 Business Management Systems</h3>
+    <td width="33%" valign="top">
+      <h3>🏢 Business Systems</h3>
       Hotel, pharmacy, courier, grocery and POS systems with role-based access, billing, reports and admin panels.
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🤖 AI Agents & Automation</h3>
-      AI chat assistants, LLM-powered features and n8n workflows that automate repetitive work and save your team hours every week.
-    </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <h3>🛒 E-commerce & WordPress</h3>
       Online stores, WooCommerce, custom themes & plugins, and REST API / third-party integrations (payments, WhatsApp, CRMs).
     </td>
@@ -90,22 +98,6 @@ class AliRaza:
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎁 Qurandazi — Promotional Draw Platform</h3>
-      <p>Lucky-draw platform with campaigns, free registration, entry tracking, winner announcements and a powerful Super Admin panel.</p>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-      <br/><br/>
-      <a href="https://qurandazi-premium-promotional-draw.vercel.app">🔗 Live Demo</a> · <a href="https://github.com/RazaSoftwareEng/Qurandazi-Premium-Promotional-Draw-Platform">📂 Code</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📦 Courier Management System</h3>
-      <p>Centralized platform to manage shipments, track deliveries, handle orders and streamline courier operations.</p>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-      <br/><br/>
-      <a href="https://courier-management-system-cms-mu.vercel.app">🔗 Live Demo</a> · <a href="https://github.com/RazaSoftwareEng/Courier-Management-System-CMS-">📂 Code</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <h3>🤖 RazGPT — AI Assistant</h3>
       <p>A friendly conversational AI assistant with a clean, responsive chat interface.</p>
       <img src="https://img.shields.io/badge/AI-8B5CF6?style=flat-square&logo=openai&logoColor=white" />
@@ -114,11 +106,11 @@ class AliRaza:
       <a href="https://raza-gpt-gamma.vercel.app">🔗 Live Demo</a> · <a href="https://github.com/RazaSoftwareEng/RazGPT">📂 Code</a>
     </td>
     <td width="50%" valign="top">
-      <h3>🛠️ MEP Society Platform</h3>
-      <p>Professional forum for Mechanical, Electrical & Plumbing engineers to share knowledge and build careers.</p>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      <h3>📦 Courier Management System</h3>
+      <p>Centralized platform to manage shipments, track deliveries, handle orders and streamline courier operations.</p>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
       <br/><br/>
-      <a href="https://mep-society.vercel.app">🔗 Live Demo</a> · <a href="https://github.com/RazaSoftwareEng/MEP-Society">📂 Code</a>
+      <a href="https://courier-management-system-cms-mu.vercel.app">🔗 Live Demo</a> · <a href="https://github.com/RazaSoftwareEng/Courier-Management-System-CMS-">📂 Code</a>
     </td>
   </tr>
 </table>
