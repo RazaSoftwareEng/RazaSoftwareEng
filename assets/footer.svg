@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="140" viewBox="0 0 900 140" role="img" aria-label="Build. Learn. Improve. Repeat.">
+  <title>Build. Learn. Improve. Repeat.</title>
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06B6D4"/>
+      <stop offset="0.5" stop-color="#4F46E5"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+    <filter id="fs" x="-20%" y="-50%" width="140%" height="200%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <path fill="#818CF8" fill-opacity="0.3">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite"
+      values="M0 140 H900 V30 C 760 0 620 60 450 34 C 280 8 140 58 0 26 Z;
+              M0 140 H900 V20 C 760 54 620 4 450 38 C 280 70 140 10 0 40 Z;
+              M0 140 H900 V30 C 760 0 620 60 450 34 C 280 8 140 58 0 26 Z"/>
+  </path>
+  <path fill="url(#fbg)">
+    <animate attributeName="d" dur="9s" repeatCount="indefinite"
+      values="M0 140 H900 V48 C 740 14 600 80 450 50 C 300 20 150 76 0 44 Z;
+              M0 140 H900 V40 C 740 74 600 18 450 56 C 300 92 150 28 0 58 Z;
+              M0 140 H900 V48 C 740 14 600 80 450 50 C 300 20 150 76 0 44 Z"/>
+  </path>
+  <text x="450" y="108" text-anchor="middle" font-family="'Segoe UI', Ubuntu, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" filter="url(#fs)" letter-spacing="1">Build. Learn. Improve. Repeat.</text>
+</svg>

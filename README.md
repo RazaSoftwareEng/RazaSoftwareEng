@@ -1,11 +1,7 @@
 <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:4F46E5,100:06B6D4&height=220&section=header&text=Ali%20Raza&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%E2%80%A2%20Full-Stack%20%26%20AI%20Developer&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Ali Raza — Software Engineer" />
-</p>
-
-<p align="center">
   <a href="https://ali-raza-software-eng.netlify.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=06B6D4&center=true&vCenter=true&width=640&lines=I+build+AI+Agents+%26+Business+Automation+%F0%9F%A4%96;Scalable+web+apps+that+grow+businesses;Python+%7C+Django+%7C+FastAPI+%7C+React+%7C+Next.js;Open+for+freelance+%26+full-time+work+%F0%9F%9A%80" alt="Typing intro" />
+    <img src="./assets/header.svg" width="100%" alt="Ali Raza — Software Engineer · Full-Stack & AI Developer" />
   </a>
 </p>
 
@@ -185,5 +181,5 @@ class AliRaza:
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:4F46E5,100:0F172A&height=120&section=footer&text=Build.%20Learn.%20Improve.%20Repeat.&fontSize=22&fontColor=ffffff&fontAlignY=65" width="100%" alt="Footer" />
+  <img src="./assets/footer.svg" width="100%" alt="Build. Learn. Improve. Repeat." />
 </p>

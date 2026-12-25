@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" role="img" aria-label="AI Agents and Automation">
+  <title>AI Agents &amp; Automation — Ali Raza</title>
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1120"/>
+      <stop offset="0.55" stop-color="#151A3D"/>
+      <stop offset="1" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="0.5" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#E879F9"/>
+      <animate attributeName="x1" values="0;-1;0" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;2;1" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.15"/>
+      <stop offset="0.5" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#818CF8" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="ring2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E879F9" stop-opacity="0.15"/>
+      <stop offset="0.5" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0.15"/>
+    </linearGradient>
+    <radialGradient id="core" cx="0.35" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.25" stop-color="#67E8F9"/>
+      <stop offset="0.7" stop-color="#4F46E5"/>
+      <stop offset="1" stop-color="#1E1B4B"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="floor" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#000000" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#4F46E5" flood-opacity="0.45"/>
+    </filter>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000" flood-opacity="0.5"/>
+    </filter>
+    <filter id="neon" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <path id="orbit" d="M -120 0 a 120 38 0 1 0 240 0 a 120 38 0 1 0 -240 0"/>
+    <clipPath id="cardClip"><rect x="20" y="16" width="860" height="280" rx="26"/></clipPath>
+  </defs>
+
+  <!-- Card with deep shadow -->
+  <rect x="20" y="16" width="860" height="280" rx="26" fill="url(#card)" filter="url(#shadow)"/>
+  <rect x="20.5" y="16.5" width="859" height="279" rx="26" fill="none" stroke="#818CF8" stroke-opacity="0.35"/>
+
+  <g clip-path="url(#cardClip)">
+    <!-- moving light sweep -->
+    <rect x="-300" y="0" width="160" height="330" fill="#FFFFFF" opacity="0.05" transform="skewX(-20)">
+      <animate attributeName="x" values="-300;1100" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <!-- twinkling stars -->
+    <g fill="#C7D2FE">
+      <circle cx="540" cy="48" r="1.6"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.4s" repeatCount="indefinite"/></circle>
+      <circle cx="860" cy="70" r="1.4"><animate attributeName="opacity" values="1;0.2;1" dur="3s" repeatCount="indefinite"/></circle>
+      <circle cx="580" cy="260" r="1.4"><animate attributeName="opacity" values="0.3;1;0.3" dur="2s" repeatCount="indefinite"/></circle>
+      <circle cx="845" cy="250" r="1.8"><animate attributeName="opacity" values="1;0.3;1" dur="2.7s" repeatCount="indefinite"/></circle>
+      <circle cx="470" cy="80" r="1.2"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.3s" repeatCount="indefinite"/></circle>
+    </g>
+  </g>
+
+  <!-- ───────── Left: text ───────── -->
+  <g font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">
+    <g filter="url(#soft)">
+      <rect x="60" y="46" width="232" height="28" rx="14" fill="#22D3EE" fill-opacity="0.12" stroke="#22D3EE" stroke-opacity="0.6"/>
+      <circle cx="78" cy="60" r="5" fill="#22C55E">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="92" y="65" font-size="13" font-weight="700" fill="#67E8F9" letter-spacing="1.5">MOST IN-DEMAND SKILL</text>
+    </g>
+
+    <text x="58" y="122" font-size="42" font-weight="800" fill="url(#title)" filter="url(#soft)">AI Agents &amp; Automation</text>
+
+    <text x="60" y="156" font-size="16" fill="#CBD5E1">Smart AI agents and workflows that work 24/7 —</text>
+    <text x="60" y="179" font-size="16" fill="#CBD5E1">so your business saves hours and scales faster.</text>
+
+    <g font-size="14" font-weight="600" fill="#E0E7FF" filter="url(#soft)">
+      <rect x="60" y="202" width="134" height="32" rx="10" fill="#4F46E5" fill-opacity="0.35" stroke="#818CF8" stroke-opacity="0.7"/>
+      <text x="127" y="223" text-anchor="middle">AI Chat Agents</text>
+      <rect x="204" y="202" width="150" height="32" rx="10" fill="#4F46E5" fill-opacity="0.35" stroke="#818CF8" stroke-opacity="0.7"/>
+      <text x="279" y="223" text-anchor="middle">LLM Integrations</text>
+      <rect x="60" y="244" width="134" height="32" rx="10" fill="#0891B2" fill-opacity="0.3" stroke="#22D3EE" stroke-opacity="0.7"/>
+      <text x="127" y="265" text-anchor="middle">n8n Workflows</text>
+      <rect x="204" y="244" width="172" height="32" rx="10" fill="#0891B2" fill-opacity="0.3" stroke="#22D3EE" stroke-opacity="0.7"/>
+      <text x="290" y="265" text-anchor="middle">WhatsApp &amp; CRM Bots</text>
+    </g>
+  </g>
+
+  <!-- ───────── Right: 3D AI orb ───────── -->
+  <!-- floor shadow (shrinks as orb rises) -->
+  <ellipse cx="700" cy="272" rx="100" ry="12" fill="url(#floor)">
+    <animate attributeName="rx" values="100;82;100" dur="3.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0.6;1" dur="3.2s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="3.2s" repeatCount="indefinite"/>
+
+    <!-- glow -->
+    <circle cx="700" cy="150" r="95" fill="url(#glow)">
+      <animate attributeName="r" values="85;100;85" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- back halves of rings are implied; rings drawn tilted for 3D -->
+    <g transform="translate(700 150) rotate(-22)">
+      <use href="#orbit" fill="none" stroke="url(#ring)" stroke-width="2.5" stroke-dasharray="8 8">
+        <animate attributeName="stroke-dashoffset" values="0;-64" dur="2s" repeatCount="indefinite"/>
+      </use>
+      <circle r="7" fill="#22D3EE" filter="url(#neon)">
+        <animateMotion dur="4s" repeatCount="indefinite"><mpath href="#orbit"/></animateMotion>
+      </circle>
+    </g>
+    <g transform="translate(700 150) rotate(28)">
+      <use href="#orbit" fill="none" stroke="url(#ring2)" stroke-width="2.5" stroke-dasharray="4 10">
+        <animate attributeName="stroke-dashoffset" values="0;56" dur="2.5s" repeatCount="indefinite"/>
+      </use>
+      <circle r="6" fill="#E879F9" filter="url(#neon)">
+        <animateMotion dur="5.5s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#orbit"/></animateMotion>
+      </circle>
+    </g>
+    <g transform="translate(700 150) rotate(90) scale(0.85)">
+      <use href="#orbit" fill="none" stroke="url(#ring)" stroke-width="1.5" stroke-opacity="0.6"/>
+      <circle r="5" fill="#A5F3FC" filter="url(#neon)">
+        <animateMotion dur="6.5s" repeatCount="indefinite"><mpath href="#orbit"/></animateMotion>
+      </circle>
+    </g>
+
+    <!-- core sphere -->
+    <circle cx="700" cy="150" r="44" fill="url(#core)" filter="url(#soft)">
+      <animate attributeName="r" values="44;47;44" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <!-- specular highlight for 3D -->
+    <ellipse cx="686" cy="132" rx="14" ry="8" fill="#FFFFFF" opacity="0.55" transform="rotate(-30 686 132)"/>
+    <text x="700" y="160" text-anchor="middle" font-family="'Segoe UI', Ubuntu, Arial, sans-serif" font-size="28" font-weight="800" fill="#FFFFFF" filter="url(#soft)">AI</text>
+  </g>
+
+  <!-- connected nodes (agents) -->
+  <g font-family="'Segoe UI', Ubuntu, Arial, sans-serif" font-size="12" font-weight="600" fill="#E0E7FF">
+    <g stroke="#818CF8" stroke-width="1.5" stroke-dasharray="3 5" fill="none" opacity="0.7">
+      <path d="M 700 150 L 560 70"><animate attributeName="stroke-dashoffset" values="0;-16" dur="1s" repeatCount="indefinite"/></path>
+      <path d="M 700 150 L 826 82"><animate attributeName="stroke-dashoffset" values="0;-16" dur="1s" repeatCount="indefinite"/></path>
+      <path d="M 700 150 L 824 226"><animate attributeName="stroke-dashoffset" values="0;-16" dur="1s" repeatCount="indefinite"/></path>
+    </g>
+    <g filter="url(#soft)">
+      <rect x="508" y="56" width="104" height="28" rx="14" fill="#0F172A" stroke="#22D3EE"/>
+      <text x="560" y="75" text-anchor="middle">Chat Agent</text>
+      <rect x="788" y="68" width="76" height="28" rx="14" fill="#0F172A" stroke="#A78BFA"/>
+      <text x="826" y="87" text-anchor="middle">n8n</text>
+      <rect x="784" y="212" width="80" height="28" rx="14" fill="#0F172A" stroke="#E879F9"/>
+      <text x="824" y="231" text-anchor="middle">CRM</text>
+    </g>
+  </g>
+</svg>

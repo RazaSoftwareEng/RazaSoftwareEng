@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-label="Ali Raza — Software Engineer, Full-Stack and AI Developer">
+  <title>Ali Raza — Software Engineer · Full-Stack &amp; AI Developer</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0F172A"/>
+      <stop offset="0.5" stop-color="#4F46E5"/>
+      <stop offset="1" stop-color="#06B6D4"/>
+      <animate attributeName="x2" values="1;0.6;1" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#06B6D4" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#818CF8" stop-opacity="0.35"/>
+    </linearGradient>
+    <filter id="txt" x="-20%" y="-40%" width="140%" height="180%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- back wave (lighter, offset) -->
+  <path fill="url(#wave2)">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite"
+      values="M0 0 H900 V228 C 760 268 620 200 450 232 C 280 264 140 206 0 236 Z;
+              M0 0 H900 V240 C 760 206 620 262 450 226 C 280 192 140 256 0 222 Z;
+              M0 0 H900 V228 C 760 268 620 200 450 232 C 280 264 140 206 0 236 Z"/>
+  </path>
+  <!-- main wave -->
+  <path fill="url(#bg)">
+    <animate attributeName="d" dur="9s" repeatCount="indefinite"
+      values="M0 0 H900 V210 C 740 250 600 180 450 214 C 300 248 150 186 0 216 Z;
+              M0 0 H900 V218 C 740 184 600 246 450 206 C 300 168 150 236 0 204 Z;
+              M0 0 H900 V210 C 740 250 600 180 450 214 C 300 248 150 186 0 216 Z"/>
+  </path>
+
+  <!-- floating particles -->
+  <g fill="#FFFFFF">
+    <circle cx="110" cy="60" r="2"><animate attributeName="cy" values="60;40;60" dur="5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.8;0.2" dur="5s" repeatCount="indefinite"/></circle>
+    <circle cx="790" cy="70" r="2.5"><animate attributeName="cy" values="70;45;70" dur="6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0.2;0.8" dur="6s" repeatCount="indefinite"/></circle>
+    <circle cx="200" cy="160" r="1.8"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="700" cy="150" r="1.8"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.5s" repeatCount="indefinite"/></circle>
+    <circle cx="840" cy="130" r="1.4"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.6s" repeatCount="indefinite"/></circle>
+    <circle cx="60" cy="120" r="1.4"><animate attributeName="opacity" values="1;0.3;1" dur="2.9s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <g font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" text-anchor="middle">
+    <text x="450" y="92" font-size="62" font-weight="800" fill="#FFFFFF" filter="url(#txt)" letter-spacing="1">
+      Ali Raza
+    </text>
+    <text x="450" y="128" font-size="20" font-weight="600" fill="#E0E7FF" filter="url(#txt)" letter-spacing="0.5">Software Engineer • Full-Stack &amp; AI Developer</text>
+
+    <!-- rotating taglines -->
+    <g font-family="'Fira Code', Consolas, 'Courier New', monospace" font-size="18" font-weight="700" fill="#67E8F9" filter="url(#glow)">
+      <text x="450" y="170" opacity="0">&gt; I build AI Agents &amp; Business Automation
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.22;0.25;1" dur="12s" begin="0s" repeatCount="indefinite"/>
+      </text>
+      <text x="450" y="170" opacity="0">&gt; Scalable web apps that grow businesses
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.22;0.25;1" dur="12s" begin="3s" repeatCount="indefinite"/>
+      </text>
+      <text x="450" y="170" opacity="0">&gt; Python | Django | FastAPI | React | Next.js
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.22;0.25;1" dur="12s" begin="6s" repeatCount="indefinite"/>
+      </text>
+      <text x="450" y="170" opacity="0">&gt; Open for freelance &amp; full-time work
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.22;0.25;1" dur="12s" begin="9s" repeatCount="indefinite"/>
+      </text>
+    </g>
+  </g>
+</svg>
